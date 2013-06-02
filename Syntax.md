@@ -31,11 +31,20 @@ This is a diagram
 ```
 (the entire diagram is displayed in green)
 
-###Default colors
+```
+<diagram bg="#0f0">
+This is a diagram
+</diagram>
+```
+(the entire diagram's background is green)
+
+####Default default colors
 The foreground color defaults to `7:0`, or `#c0c0c0`. The background color defaults to `0:0`, or `#000000`.
 
-###Resetting
-`[#]` resets the foreground color to the default (specified in 
+###Resetting colors
+* `[#]` resets the foreground color to the default (specified in the `<diagram>` tag's attributes; falls back to default otherwise).
+* `[@]` resets the background color.
+* `[@#]` and `[@#]` reset both.
 
 ### Using DF colors
 The 16 DF colors are automatically translated into HTML colors (in the form `0-7:0-1`). The colors are listed here, taken from [Color.php](https://github.com/lethosor/DFDiagram/blob/master/Color.php):
