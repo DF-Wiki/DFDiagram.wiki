@@ -1,3 +1,5 @@
 Welcome to the DFDiagram wiki!
 
-[Syntax](wiki/Syntax)
+A few useful articles:
+* [Syntax](wiki/Syntax)
+* [Variables](wiki/Variables)
