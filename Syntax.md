@@ -1,3 +1,5 @@
+[[Variables]] have a similar syntax; see that page for more information.
+
 ##Basic diagram syntax
 ```
 <diagram>
