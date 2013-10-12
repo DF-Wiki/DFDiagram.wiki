@@ -10,6 +10,3 @@ To display the value of a variable, use this syntax:
 ```
 
 Note that you can redefine variables; doing this will only affect the displayed values *after* the new definition.
-
-## See also
-[[Syntax]]
