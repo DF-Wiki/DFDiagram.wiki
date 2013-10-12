@@ -1,1 +1,1 @@
-[Installation](https://github.com/lethosor/DFDiagram/blob/master/README.md)
+[Installation](https://github.com/lethosor/DFDiagram/blob/master/README.md#installation) | [Readme](https://github.com/lethosor/DFDiagram/blob/master/README.md)
