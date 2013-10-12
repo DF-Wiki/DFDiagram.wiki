@@ -1,10 +1,8 @@
-## Syntax
-You can define variables by using this syntax:
+## Defining variables
 ```text
 [$varname=(value)]
 ```
-
-To display the value of a variable, use this syntax:
+## Displaying variables
 ```text
 [$varname]
 ```
