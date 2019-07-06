@@ -1,12 +1,12 @@
-##Basic diagram syntax
+## Basic diagram syntax
 ```
 <diagram>
 This is a diagram
 </diagram>
 ```
 
-##Colors
-###Foreground colors:
+## Colors
+### Foreground colors:
 ```
 <diagram>
 This is a [#f00]diagram
@@ -14,7 +14,7 @@ This is a [#f00]diagram
 ```
 (the word "diagram" is displayed in red)
 
-###Foreground colors:
+### Foreground colors:
 ```
 <diagram>
 This is a [@f00]diagram
@@ -23,7 +23,7 @@ This is a [@f00]diagram
 (the word "diagram" is highlighted in red)
 
 
-###Default colors
+### Default colors
 ```
 <diagram fg="#0f0">
 This is a diagram
@@ -38,10 +38,10 @@ This is a diagram
 ```
 (the entire diagram's background is green)
 
-####Default default colors
+#### Default default colors
 The foreground color defaults to `7:0`, or `#c0c0c0`. The background color defaults to `0:0`, or `#000000`.
 
-###Resetting colors
+### Resetting colors
 * `[#]` resets the foreground color to the default (specified in the `<diagram>` tag's attributes; falls back to default otherwise).
 * `[@]` resets the background color.
 * `[@#]` and `[@#]` reset both.
